@@ -1,0 +1,12 @@
+@"
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.idea/
+*.log
+.DS_Store
+.env
+"@ | Out-File -FilePath .gitignore -Encoding utf8
